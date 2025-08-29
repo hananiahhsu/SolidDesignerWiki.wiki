@@ -1,7 +1,7 @@
-# High‑Level Solution Design (HLSD) — Template
+# High‑Level Solution Design (HLSD)
 
 Version: 0.1  
-Owner: <your name>  
+Owner: <hananiah>  
 Date: 2025-08-29  
 Status: Draft
 
