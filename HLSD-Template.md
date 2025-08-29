@@ -1,3 +1,5 @@
+警告：未经允许，严禁转载
+
 # High‑Level Solution Design (HLSD)
 
 Version: 0.1  
