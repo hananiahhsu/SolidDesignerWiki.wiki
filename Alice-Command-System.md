@@ -1,4 +1,4 @@
-警告：未经许可，严谨转载，特别是转载到CSDN,博客园等平台，对于无耻之徒，法律后果自负
+
 # Introduction
 This command framework is benchmarked against the command-system designs of CATIA, Creo, and SOLIDWORKS. Informed by an in-depth analysis of their architectures, it integrates contemporary best-practice design principles.
 
